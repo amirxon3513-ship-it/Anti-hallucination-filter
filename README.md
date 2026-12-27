@@ -7,13 +7,15 @@ Inside the zip, `core/formula_core.js` derives the verdict from K and a mark ("m
 
 The filter is only as good as the marks: a wrong mark gives a wrong verdict.
 
+## AI mode (v2.13)
+The AI only marks whether a claim matches or contradicts each fact; it does not see K. The verdict comes from the formula over K. Run on 40 claims (WIUT attendance and conflicting sources): 39 correct, 0 false confirmations, 1 rejection in a disputed case. One run, small set, claims written by an AI, a fast model.
+
 ## Tests, 26-27 December 2026
 Small sets on WIUT attendance rules and invented conflicting sources; claims and expected answers were written by an AI. Not a pilot and not a product accuracy figure.
 
 | Who checked | Result | False confirmations |
 |---|---|---|
 | Local engine v2.9, 100 claims | 40/100 | 5 |
-| AI rewrites + local engine | 64/100 | 2 |
 | AI alone | 100/100 | 0 |
 | AI matches + K formulas | 100/100, rerun 99/100 | 0 |
 | Same, conflicting sources | 59/60, rerun 29/60 (matching broke) | 1, rerun 11 |
@@ -22,4 +24,4 @@ Small sets on WIUT attendance rules and invented conflicting sources; claims and
 
 No advantage over an AI alone has been shown yet.
 
-The site in `anti_hallucination_filter_github_pages.zip` is version v2.12.
+The site in `anti_hallucination_filter_github_pages.zip` is version v2.13.
